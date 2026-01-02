@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background-color: theme("colors.nimbus-blue.50");
+}
+
+body {
+  @apply text-nimbus-slate;
+}
+
+.gradient-ring {
+  background: radial-gradient(
+    circle at top right,
+    rgba(0, 98, 255, 0.12),
+    transparent 60%
+  );
+}
